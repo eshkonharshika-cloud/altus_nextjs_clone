@@ -1,3 +1,7 @@
+placeholder:text-indigo-300 
+ 
+text-white
+ 
 default as 
  
 import { algoliasearch } from "algoliasearch";

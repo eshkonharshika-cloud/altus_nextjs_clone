@@ -53,22 +53,35 @@ export default function SearchPage() {
         <div className="max-w-6xl mx-auto px-10">
 
           {/* Search Input */}
-          <div className="flex items-center gap-3 text-lg">
-            <Search className="text-indigo-300" />
-            <input
-              type="text"
-              placeholder="Search altusgroup.com"
-              value={query}
-              onChange={(e) => setQuery(e.target.value)}
-              className="w-full bg-transparent outline-none border-none text-white placeholder:text-indigo-300"
-            />
-          </div>
+          <div className="relative flex items-center gap-3 text-lg w-full ml-10">
+          <Search className="text-indigo-300" />
+          
+          <input
+            type="text"
+            placeholder="Search altusgroup.com"
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            className="w-full bg-transparent outline-none border-none text-white placeholder:text-indigo-300 pr-8"
+          />
+
+          {/* Clear Button */}
+          {query && (
+            <button
+              onClick={() => setQuery("")}
+              className="absolute right-2 text-white/50 hover:text-white transition"
+              aria-label="Clear search"
+            >
+              ✕
+            </button>
+          )}
+        </div>
+
 
           <hr className="my-6 h-px border-0 bg-white/30" />
 
           {/* DEFAULT CONTENT */}
           {showDefault && (
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-20">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-20 ">
               <div>
                 <h3 className="text-lime-400 text-sm mb-5">
                   Suggested Links
