@@ -1,3 +1,7 @@
+NEXT_PUBLIC_CONTENTFUL_SPACE_ID=ivo5sc8bbuvy
+ 
+NEXT_PUBLIC_CONTENTFUL_ACCESS_TOKEN=
+ 
 placeholder:text-indigo-300 
  
 text-white
